@@ -1,7 +1,6 @@
-# Wallpaper Downloader
-This is a small application that is used to download the daily "image of the day" from NASA. <br>
-You can use my api. But if you are going to be using this with the automatic download <br>
-I am going to ask that you make your own account on the NASA website and use your api instead<br>
+# SA ID Validator
+This is a command line interface that will tell you all the information it can about<br>
+and SA ID that you give it. It will also tell you if the ID is valid or not.<br>
 ___
 ### Installation 
 You need to decide where you want this code to be downloaded to<br>
@@ -16,23 +15,19 @@ Now navigate to you the folder you want to use with<br>
 cd (your filepath)
 
 Get the project<br>
-git clone https://github.com/SilasNight/wallpaper-downloader
+git clone https://github.com/SilasNight/ID_Validator
 
 Create a virtual enviroment for the project<br>
 python3 -m venv .venv
 
 Navigate to the project<br>
-cd wallpaper-downloader
+cd ID_Validator
 
 Install the requirements<br>
 pip install -r requirements.txt
 
 Run the program<br>
 py main.py
-___
-
-### Making independant executable
-I would love to give advice on this but I haven't found a way to make it work without the temp file issue
 ___
 
 ### Contributor
